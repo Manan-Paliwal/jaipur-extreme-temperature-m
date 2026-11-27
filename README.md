@@ -79,7 +79,7 @@ This threshold analysis is part of the academic project and should not be interp
 ## Repository Structure
 
 ```text
-jaipur-extreme-temperature-m/
+jaipur-temperature-prediction/
 ├── Jaipur_Extreme_Temperature_Weeks_1_to_6.ipynb
 ├── README.md
 └── .gitignore
